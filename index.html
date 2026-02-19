@@ -63,7 +63,7 @@
 				t1 = t * (4 / 5);
 				u1 = "Kelvin";
 			}
-
+			return {"temp":t1,"unit":u1};
 		}
 		$(document).ready(function () {
 			$("button").click(function () {
@@ -74,7 +74,9 @@
 
 				var result = calculate(t,u);
 
-				alert("Temperature is " + t1 + " in " + u1);
+				//alert("Temperature is " + t1 + " in " + u1);
+				$("#result").html("temperature is <br>" +
+					result.temp+"<br in "+result.unit);
 			});
 		});
 	</script>
